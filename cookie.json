@@ -1,0 +1,19 @@
+{
+  "version": "tough-cookie@4.1.4",
+  "storeType": "hl",
+  "rejectPublicSuffixes": true,
+  "enableLooseMode": false,
+  "allowSpecialUseDomain": true,
+  "prefixSecurity": "silent",
+  "cookies": [
+    {
+      "key": "PHPSESSID",
+      "value": "3nm7bajtj78q1cm1bt9k9qrtb3",
+      "domain": "kanav.ad",
+      "path": "/",
+      "hostOnly": true,
+      "creation": "2026-06-13T11:39:41.049Z",
+      "lastAccessed": "2026-06-13T11:39:58.093Z"
+    }
+  ]
+}

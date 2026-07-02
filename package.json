@@ -1,0 +1,12 @@
+{
+  "name": "any-jstv-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "fastify": "^4.29.0"
+  }
+}
