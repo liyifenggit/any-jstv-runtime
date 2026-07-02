@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  any-jstv-runtime:
+    build: .
+    container_name: any-jstv-runtime
+    ports:
+      - "19989:19989"
+    restart: always
+    environment:
+      - NODE_ENV=production
